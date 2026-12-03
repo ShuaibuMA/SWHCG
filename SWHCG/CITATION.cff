@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "SWHCG: code and data for the spectrally weighted hybrid conjugate gradient method"
+authors:
+  - family-names: Audu
+    given-names: Muhammad Shuaibu
+  - family-names: Choi
+    given-names: Hayoung
+  - family-names: Rehman
+    given-names: Maaz Ur
+license: MIT
+preferred-citation:
+  type: article
+  title: "Spectrally Weighted Hybrid Conjugate Gradient Method for Unconstrained Optimization"
+  authors:
+    - family-names: Audu
+      given-names: Muhammad Shuaibu
+    - family-names: Choi
+      given-names: Hayoung
+    - family-names: Rehman
+      given-names: Maaz Ur
+  journal: "AIMS Mathematics"
+  status: submitted
