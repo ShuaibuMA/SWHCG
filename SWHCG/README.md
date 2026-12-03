@@ -2,7 +2,7 @@
 
 Code, test problems and run-level results for
 
-> M. S. Audu, H. Choi, M. U. Rehman, *Spectrally Weighted Hybrid Conjugate Gradient Method for Unconstrained Optimization*, AIMS Mathematics (under revision, manuscript Math-32238).
+> S. M. Audu, H. Choi, M. ur. Rehman, *Spectrally Weighted Hybrid Conjugate Gradient Method for Unconstrained Optimization*
 
 The method mixes the Liu–Storey (LS) and Kamandi–Amini (KMD) parameters,
 β_k = (1 − θ_k) β_k^LS + θ_k β_k^KMD, with the weight θ_k = θ̄ (1 − γ_k)^p and
